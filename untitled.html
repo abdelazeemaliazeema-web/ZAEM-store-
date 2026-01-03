@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZAEM STORE</title>
+  <meta name="description" content="ZAEM STORE - محتوى عن لعبة بيس + ستور لخدمات الحسابات" />
+  <style>
+    :root{
+      --bg:#070b18;
+      --card:rgba(255,255,255,.06);
+      --border:rgba(255,255,255,.14);
+      --text:#eaf0ff;
+      --muted:rgba(234,240,255,.75);
+      --accent:#38bdf8;
+      --accent2:#a78bfa;
+      --ok:#22c55e;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: radial-gradient(1200px 700px at 20% -10%, rgba(56,189,248,.25), transparent 55%),
+                  radial-gradient(1000px 600px at 110% 10%, rgba(167,139,250,.22), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit}
+    .wrap{max-width:1000px; margin:auto; padding:18px}
+    .topbar{
+      display:flex; gap:10px; align-items:center; justify-content:space-between;
+      padding:14px 18px; border:1px solid var(--border); border-radius:18px;
+      background:rgba(0,0,0,.22); backdrop-filter: blur(10px);
+      position:sticky; top:10px; z-index:10;
+    }
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{
+      width:42px; height:42px; border-radius:14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display:grid; place-items:center; font-weight:900;
+      box-shadow: 0 12px 30px rgba(0,0,0,.35);
+    }
+    .brand h1{font-size:16px; margin:0}
+    .brand p{margin:0; font-size:12px; color:var(--muted)}
+    .btns{display:flex; gap:8px; flex-wrap:wrap}
+    .btn{
+      border:1px solid var(--border); background:rgba(255,255,255,.06);
+      color:var(--text); padding:10px 12px; border-radius:14px;
+      text-decoration:none; display:inline-flex; gap:8px; align-items:center;
+      cursor:pointer;
+      transition:.15s transform ease, .15s background ease;
+    }
+    .btn:hover{transform: translateY(-1px); background:rgba(255,255,255,.10)}
+    .btn.primary{border-color:rgba(56,189,248,.55)}
+    .btn.good{border-color:rgba(34,197,94,.55)}
+    .hero{
+      margin-top:16px;
+      padding:26px 18px;
+      border:1px solid var(--border);
+      border-radius:22px;
+      background: linear-gradient(135deg, rgba(56,189,248,.14), rgba(167,139,250,.10));
+    }
+    .hero h2{margin:0 0 8px; font-size:28px; letter-spacing:.3px}
+    .hero p{margin:0; color:var(--muted); line-height:1.7}
+    .grid{display:grid; gap:12px; margin-top:14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));}
+    .card{
+      padding:16px;
+      border:1px solid var(--border);
+      border-radius:18px;
+      background:var(--card);
+      backdrop-filter: blur(10px);
+    }
+    .card h3{margin:0 0 8px; font-size:16px}
+    .card p{margin:0; color:var(--muted); line-height:1.7; font-size:14px}
+    .tag{
+      display:inline-block;
+      font-size:12px; color:rgba(234,240,255,.85);
+      padding:6px 10px; border-radius:999px;
+      border:1px solid var(--border);
+      background:rgba(0,0,0,.18);
+      margin-top:10px;
+    }
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:10px;
+      margin-top:18px;
+    }
+    .section-title h2{margin:0; font-size:18px}
+    .section-title span{color:var(--muted); font-size:12px}
+    footer{
+      margin-top:18px;
+      padding:16px 0;
+      color:rgba(234,240,255,.60);
+      text-align:center;
+      font-size:12px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px; border-radius:999px;
+      border:1px solid var(--border); background:rgba(255,255,255,.06);
+      color:var(--muted); font-size:12px;
+    }
+    .small{font-size:12px; color:var(--muted)}
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo">Z</div>
+        <div>
+          <h1>ZAEM STORE</h1>
+          <p data-i18n="topline">محتوى بيس + ستور خدمات الحسابات</p>
+        </div>
+      </div>
+
+      <div class="btns">
+        <button class="btn primary" id="langBtn" type="button" aria-label="Switch language">
+          🌐 <span data-i18n="lang">عربي / English</span>
+        </button>
+        <a class="btn good" href="https://t.me/ZAEMGTA" target="_blank" rel="noopener">
+          💬 <span data-i18n="contactBtn">تواصل على تليجرام</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <h2 data-i18n="heroTitle">مرحباً بك في ZAEM STORE</h2>
+      <p data-i18n="heroDesc">
+        مرحبا بك في موقعي انا زعيم استور بقدم محتوي عن لعبه بيس وعندي استور لبيع وشراء الحسابات.
+      </p>
+      <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+        <span class="pill">⚡ <span data-i18n="fast">سريع وبسيط</span></span>
+        <span class="pill">📱 <span data-i18n="mobile">متوافق مع الموبايل</span></span>
+        <span class="pill">🔗 <span data-i18n="links">روابط مباشرة</span></span>
+      </div>
+      <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn" href="#links">🔗 <span data-i18n="goLinks">روابطي</span></a>
+        <a class="btn" href="#project">🧩 <span data-i18n="goProject">مشروعنا</span></a>
+        <a class="btn" href="#contact">📩 <span data-i18n="goContact">التواصل</span></a>
+      </div>
+      <p class="small" style="margin-top:10px" data-i18n="note">
+        ملاحظة: تعاملات الحسابات قد تكون لها شروط حسب اللعبة والمنصات. استخدم الموقع بمسؤولية.
+      </p>
+    </section>
+
+    <div class="section-title" id="links">
+      <h2 data-i18n="linksTitle">روابط ZAEM STORE</h2>
+      <span data-i18n="linksHint">اختار المنصة اللي تحبها</span>
+    </div>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Facebook</h3>
+        <p data-i18n="fbDesc">تابع الصفحة على فيسبوك لكل جديد.</p>
+        <a class="btn" href="https://www.facebook.com/share/15TBgVG9A7K/" target="_blank" rel="noopener">
+          🔗 <span data-i18n="open">فتح</span>
+        </a>
+        <div class="tag">facebook.com</div>
+      </div>
+
+      <div class="card">
+        <h3>Telegram</h3>
+        <p data-i18n="tgDesc">القناة/الستور والتواصل الأساسي.</p>
+        <a class="btn good" href="https://t.me/ZAEMGTA" target="_blank" rel="noopener">
+          💬 <span data-i18n="join">دخول</span>
+        </a>
+        <div class="tag">t.me/ZAEMGTA</div>
+      </div>
+
+      <div class="card">
+        <h3>TikTok</h3>
+        <p data-i18n="ttDesc">فيديوهات ومحتوى سريع عن بيس.</p>
+        <a class="btn" href="https://www.tiktok.com/@zaem..g.ing?_r=1&_t=ZS-92lvQocZKyq" target="_blank" rel="noopener">
+          🎥 <span data-i18n="open">فتح</span>
+        </a>
+        <div class="tag">tiktok.com</div>
+      </div>
+    </section>
+
+    <div class="section-title" id="project">
+      <h2 data-i18n="projectTitle">مشروعنا</h2>
+      <span data-i18n="projectHint">الرابط الرسمي للمشروع</span>
+    </div>
+
+    <section class="card">
+      <h3 data-i18n="projectName">ZAEMGTA على تليجرام</h3>
+      <p data-i18n="projectDesc">تابع المشروع من هنا، وكل التحديثات والخدمات بتنزل على نفس القناة.</p>
+      <a class="btn primary" href="https://t.me/ZAEMGTA" target="_blank" rel="noopener">
+        🚀 <span data-i18n="go">اذهب للمشروع</span>
+      </a>
+    </section>
+
+    <div class="section-title" id="contact">
+      <h2 data-i18n="contactTitle">التواصل</h2>
+      <span data-i18n="contactHint">أسرع رد عندنا على تليجرام</span>
+    </div>
+
+    <section class="card">
+      <h3 data-i18n="contactHow">ازاي تتواصل؟</h3>
+      <p data-i18n="contactDesc">
+        طرق التواصل عن طريق التليجرام: هتخش على رابط التليجرام اللي فوق وهتكلمنا.
+      </p>
+      <a class="btn good" href="https://t.me/ZAEMGTA" target="_blank" rel="noopener">
+        💬 <span data-i18n="msg">افتح تليجرام</span>
+      </a>
+      <p class="small" style="margin-top:10px">
+        <span class="mono">t.me/ZAEMGTA</span>
+      </p>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> ZAEM STORE</div>
+    </footer>
+  </div>
+
+  <script>
+    const i18n = {
+      ar: {
+        topline: "محتوى بيس + ستور خدمات الحسابات",
+        lang: "عربي / English",
+        contactBtn: "تواصل على تليجرام",
+        heroTitle: "مرحباً بك في ZAEM STORE",
+        heroDesc: "مرحبا بك في موقعي انا زعيم استور بقدم محتوي عن لعبه بيس وعندي استور لبيع وشراء الحسابات.",
+        fast: "سريع وبسيط",
+        mobile: "متوافق مع الموبايل",
+        links: "روابط مباشرة",
+        goLinks: "روابطي",
+        goProject: "مشروعنا",
+        goContact: "التواصل",
+        note: "ملاحظة: تعاملات الحسابات قد تكون لها شروط حسب اللعبة والمنصات. استخدم الموقع بمسؤولية.",
+        linksTitle: "روابط ZAEM STORE",
+        linksHint: "اختار المنصة اللي تحبها",
+        fbDesc: "تابع الصفحة على فيسبوك لكل جديد.",
+        tgDesc: "القناة/الستور والتواصل الأساسي.",
+        ttDesc: "فيديوهات ومحتوى سريع عن بيس.",
+        open: "فتح",
+        join: "دخول",
+        projectTitle: "مشروعنا",
+        projectHint: "الرابط الرسمي للمشروع",
+        projectName: "ZAEMGTA على تليجرام",
+        projectDesc: "تابع المشروع من هنا، وكل التحديثات والخدمات بتنزل على نفس القناة.",
+        go: "اذهب للمشروع",
+        contactTitle: "التواصل",
+        contactHint: "أسرع رد عندنا على تليجرام",
+        contactHow: "ازاي تتواصل؟",
+        contactDesc: "طرق التواصل عن طريق التليجرام: هتخش على رابط التليجرام اللي فوق وهتكلمنا.",
+        msg: "افتح تليجرام"
+      },
+      en: {
+        topline: "PES content + account services store",
+        lang: "Arabic / English",
+        contactBtn: "Chat on Telegram",
+        heroTitle: "Welcome to ZAEM STORE",
+        heroDesc: "Welcome to my website. I’m ZAEM STORE: I create PES content and run a store for account services.",
+        fast: "Fast & simple",
+        mobile: "Mobile-friendly",
+        links: "Direct links",
+        goLinks: "My links",
+        goProject: "Project",
+        goContact: "Contact",
+        note: "Note: account-related services may be subject to game/platform rules. Use responsibly.",
+        linksTitle: "ZAEM STORE Links",
+        linksHint: "Choose your favorite platform",
+        fbDesc: "Follow on Facebook for updates.",
+        tgDesc: "Main channel/store and primary contact.",
+        ttDesc: "Short videos and PES content.",
+        open: "Open",
+        join: "Join",
+        projectTitle: "Our Project",
+        projectHint: "Official project link",
+        projectName: "ZAEMGTA on Telegram",
+        projectDesc: "Follow the project here. Updates and services are posted on the same channel.",
+        go: "Go to project",
+        contactTitle: "Contact",
+        contactHint: "Fastest replies on Telegram",
+        contactHow: "How to contact us?",
+        contactDesc: "Contact via Telegram: open the Telegram link above and message us there.",
+        msg: "Open Telegram"
+      }
+    };
+
+    let current = "ar";
+
+    function applyLang(lang){
+      current = lang;
+      const isAr = lang === "ar";
+      document.documentElement.lang = isAr ? "ar" : "en";
+      document.documentElement.dir = isAr ? "rtl" : "ltr";
+      document.querySelectorAll("[data-i18n]").forEach(el=>{
+        const key = el.getAttribute("data-i18n");
+        if (i18n[lang][key]) el.textContent = i18n[lang][key];
+      });
+    }
+
+    document.getElementById("langBtn").addEventListener("click", ()=>{
+      applyLang(current === "ar" ? "en" : "ar");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    applyLang("ar");
+  </script>
+</body>
+</html>
